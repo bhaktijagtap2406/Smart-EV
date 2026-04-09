@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track Your Bus - Future EVs</title>
+    <link rel="stylesheet" href="tracking.css">
+    <link rel="icon" href="EVN - Copy.png" type="image/png">
+    <!-- Google Maps API (With Places for Autocomplete) -->
+</head>
+<body>
+    <header class="tracking-header">
+        <h1>Future EVs - Bus Tracking</h1>
+        <p>Track your bus in real-time and view the journey!</p>
+    </header>
+    
+
+    <section class="tracking-page">
+        <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.8354345096194!2d-122.4782076846823!3d37.81992897975159!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808581f0dcb50681%3A0xa3ad418e7bb0b5de!2sGolden%20Gate%20Bridge!5e0!3m2!1sen!2sus!4v1609456934781!5m2!1sen!2sus" 
+        width="80%" 
+        height="400" 
+        style="border:0;" 
+        allowfullscreen="" 
+        loading="lazy">
+    </iframe>
+    
+        <!-- Real-time tracking information -->
+        <div id="tracking-info">
+            <h2>Tracking Details</h2>
+            <p id="vehicle-status">Vehicle Status: <span id="status">Waiting for update...</span></p>
+            <p id="estimated-time">Estimated Time of Arrival: <span id="eta">Loading...</span></p>
+        </div>
+    </section>
+
+    <script src="tracking.js"></script>
+</body>
+</html>

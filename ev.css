@@ -1,0 +1,73 @@
+/* General Body Styles */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(120deg, #00aaff, #00ff6a);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* Header Styles */
+header h1 {
+    font-size: 4rem;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    opacity: 0; /* Start with hidden text */
+    animation: fadeIn 3s ease-in-out forwards/* Animation applied */
+}
+
+/* Footer */
+footer {
+    position: absolute;
+    bottom: 20px;
+    font-size: 0.9rem;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+/* Keyframes for Fade-in Effect */
+@keyframes fadeIn {
+    0% {
+        opacity: 0; /* Invisible at start */
+        transform: translateY(20px); /* Start slightly below */
+    }
+    100% {
+        opacity: 1; /* Fully visible at end */
+        transform: translateY(0); /* Back to original position */
+    }
+}
+
+
+/* Basic Button Styles */
+.btn {
+    display: inline-block;
+    padding: 10px 20px; /* adjust padding for size */
+    font-size: 1rem; /* Font size for text */
+    color: #fff; /* Text color */
+    background-color: #0077cc; /* Button color */
+    border: none; /* No border */
+    border-radius: 5px; /* Rounded corners */
+    text-decoration: none; /* Remove underline */
+    text-align: center; /* Center text */
+    cursor: pointer; /* Pointer on hover */
+    position: fixed; /* Position the button fixed to the viewport */
+    bottom: 90px; /* Place the button 20px from the bottom */
+    left: 43%; /* Move the button horizontally to the center */
+    transition: background-color 0.3s ease, transform 0.2s ease; /* Smooth transitions */
+}
+
+/* Hover Effect */
+.btn:hover {
+    background-color: #005fa3; /* Darker color on hover */
+    transform: translateY(-3px); /* Lift button on hover */
+}
+
+/* Active State */
+.btn:active {
+    transform: translateY(0); /* Reset position when clicked */
+}

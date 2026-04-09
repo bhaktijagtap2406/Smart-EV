@@ -1,0 +1,178 @@
+/* General Styles */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0047ab, #00a87e);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Booking Header */
+.booking-header {
+    background-color: #003b8b;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.booking-header h1 {
+    font-size: 2.5rem;
+}
+
+.booking-header p {
+    font-size: 1.2rem;
+}
+
+/* Booking Form */
+.booking-form {
+    background-color: #005e99;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.booking-form h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    font-size: 1.1rem;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #fff;
+    color: #333;
+}
+  
+
+/* Button Style */
+#submit-btn {
+    background-color: #00ff6a;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    border: none;
+    transition: background-color 0.3s;
+    margin-bottom: 50px;
+}
+
+.styled-image {
+    width: 100%;
+    height: auto;
+    border: 2px solid #333;
+    border-radius: 10px;
+    object-fit: cover;
+    filter: grayscale(50%);
+  }
+  
+ 
+
+#submit-btn:hover {
+    background-color: #009e4d;
+}
+
+/* Confirmation Message */
+.confirmation-message {
+    background-color: #003b8b;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 10px;
+    display: none;
+}
+/* Booking Section */
+.booking {
+    background-color:  #0e5e98;
+    padding: 2rem;
+    text-align: center;
+}
+
+#ride-form {
+    max-width: 500px;
+
+    margin: 0 auto;
+    text-align: center;
+}
+
+#ride-form label {
+    display: block;
+    margin-top: 1rem;
+}
+
+#ride-form input, #ride-form button {
+    width: 100%;
+    padding: 0.5rem;
+    margin-top: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+
+.book-btn {
+    background-color:  #15d465;
+    color: rgb(8, 2, 2);
+    border: none;
+    padding: 0.8rem;
+    margin-top: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.book-btn:hover {
+    background-color: #088425;
+}
+.hidden {
+    padding: 30px;
+    background-color: #005e99;
+    border-radius: 10;
+}
+.styled-image {
+    margin-top: 40px;
+    width: 40%;
+    height: auto;
+    border: 2px solid #333;
+    border-radius: 10px;
+    object-fit: cover;
+    filter: grayscale(50%);
+    padding: 0;
+  }
+  
+/* Confirmation Message */
+#confirmation-message {
+    background-color:linear-gradient(135deg, #0047ab, #00a87e);;
+    border:  #0077cc;
+    color: #f5f8f6;
+    padding: 1rem;
+    margin-top: 1rem;
+    border-radius: 5px;
+}
+
+
+.confirmation-message p {
+    font-size: 1.2rem;
+}
+
+.hidden {
+    display: none;
+}
+
+#map {
+    margin-top: 20px;
+    height: 400px;
+    width: 100%;
+    border-radius: 10px;
+}

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Card Subscription</title>
+    <link rel="stylesheet" href="smartcard.css">
+    <script defer src="smartcard.js"></script>
+    <link rel="icon" href="EVN - Copy.png" type="image/png">
+</head>
+<body>
+    <!-- Header -->
+    <header class="navbar">
+        <div class="logo">SmartCard Service</div>
+        <nav>
+            <a href="#features">Features</a>
+            <a href="#subscribe">Subscribe</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Go Smart with Our Subscription</h1>
+        <p>Subscribe now and enjoy seamless travel with your personalized Smart Card.</p>
+        <button class="cta-btn" onclick="scrollToSubscription()">Get Started</button>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <h2>Why Choose SmartCard?</h2>
+        <div class="features-grid">
+            <div class="feature">
+                <img src="hand-using-paper-smart-card-600nw-2002608653.webp" alt="Convenience">
+                <h3>Convenience</h3>
+                <p>Skip the queues and pay effortlessly.</p>
+            </div>
+            <div class="feature">
+                <img src="im.png" alt="Security">
+                <h3>Security</h3>
+                <p>Your transactions are safe with us.</p>
+            </div>
+            <div class="feature">
+                <img src="images.jpg" alt="Eco-Friendly">
+                <h3>Eco-Friendly</h3>
+                <p>Reduce paper waste with digital solutions.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Subscription Section -->
+    <section id="subscribe" class="subscription">
+        <h2>Subscribe to SmartCard</h2>
+        <form id="subscription-form">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="Your Name" required>
+            
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="Your Email" required>
+            
+            <label for="card-type">Card Type</label>
+            <select id="card-type" required>
+                <option value="" disabled selected>Select Card Type</option>
+                <option value="monthly">Monthly</option>
+                <option value="yearly">Yearly</option>
+                <option value="student">Student</option>
+            </select>
+            
+            <button type="submit" class="subscribe-btn">Subscribe Now</button>
+        </form>
+        <div id="confirmation-message" class="hidden">
+            <p>Thank you for subscribing! Your Smart Card will be delivered soon.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 SmartCard Service. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GoGreen Buses</title>
+    <link rel="stylesheet" href="navigation.css">
+    <link rel="icon" href="EVN - Copy.png" type="image/png">
+    <script defer src="navigation.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="navbar">
+        <div class="logo">GoGreen Buses</div>
+        <nav class="nav-menu">
+            <a href="#home">Home</a>
+            <a href="#book-tickets">Book Tickets</a>
+            <a href="#routes">Routes & Schedules</a>
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact Us</a>
+            <button class="login-btn">Login/Sign Up</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <h1>Travel Green, Travel Smart!</h1>
+        <p>Discover the future of eco-friendly travel with GoGreen Buses.</p>
+        <div class="search-bar">
+            <input type="text" placeholder="From" id="from">
+            <input type="text" placeholder="To" id="to">
+            <input type="date" id="date">
+            <button id="search-btn">Search</button>
+        </div>
+    </section>
+
+    <!-- Routes Section -->
+    <section id="routes">
+        <h2>Our Routes & Schedules</h2>
+        <div id="route-map" class="map">Interactive Route Map Coming Soon</div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About GoGreen Buses</h2>
+        <p>Committed to reducing carbon footprints, one journey at a time!</p>
+        <div class="eco-tracker">
+            <h3>CO2 Emissions Saved:</h3>
+            <span id="co2-counter">Loading...</span> kg
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <form id="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 GoGreen Buses. All Rights Reserved.</p>
+        <div class="social-media">
+            <a href="#" title="Facebook">Facebook</a>
+            <a href="#" title="Twitter">Twitter</a>
+            <a href="#" title="Instagram">Instagram</a>
+        </div>
+    </footer>
+</body>
+</html>

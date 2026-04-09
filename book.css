@@ -1,0 +1,99 @@
+/* General Reset */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #0078d4;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar a {
+    color: white;
+    margin-left: 1rem;
+    text-decoration: none;
+}
+
+.navbar a:hover {
+    text-decoration: underline;
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    padding: 4rem 2rem;
+    background: linear-gradient(to right, #0078d4, #00b3e6);
+    color: white;
+}
+
+/* Booking Section */
+.booking {
+    background-color: #f4f4f4;
+    padding: 2rem;
+    text-align: center;
+}
+
+#ride-form {
+    max-width: 500px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+#ride-form label {
+    display: block;
+    margin-top: 1rem;
+}
+
+#ride-form input, #ride-form button {
+    width: 100%;
+    padding: 0.5rem;
+    margin-top: 0.5rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.book-btn {
+    background-color: #0078d4;
+    color: white;
+    border: none;
+    padding: 0.8rem;
+    margin-top: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.book-btn:hover {
+    background-color: #005fa3;
+}
+
+/* Confirmation Message */
+#confirmation-message {
+    background-color: #d4edda;
+    border: 1px solid #c3e6cb;
+    color: #155724;
+    padding: 1rem;
+    margin-top: 1rem;
+    border-radius: 5px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background-color: #0078d4;
+    color: white;
+    padding: 1rem;
+}

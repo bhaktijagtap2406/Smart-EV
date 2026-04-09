@@ -1,0 +1,120 @@
+/* Global Styles */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(120deg, #00aaff, #00ff6a);
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background: linear-gradient(120deg, #05405d, #17c25e);
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-menu a {
+    margin: 0 1rem;
+    color: white;
+    text-decoration: none;
+}
+
+.login-btn {
+    padding: 0.5rem 1rem;
+    background-color: white;
+    color: #28a745;
+    border: none;
+    cursor: pointer;
+}
+
+.login-btn:hover {
+    background: linear-gradient(120deg, #00aaff, #00ff6a);
+    color: white;
+}
+
+/* Hero Section */
+.hero-section {
+    text-align: center;
+    padding: 4rem 1rem;
+    background: linear-gradient(120deg, #00aaff, #00ff6a);
+    color: white;
+}
+
+.search-bar {
+    margin-top: 2rem;
+}
+
+.search-bar input, .search-bar button {
+    padding: 0.8rem;
+    margin: 0.5rem;
+}
+
+#search-btn {
+    background-color: #148aeb;
+    border: none;
+    cursor: pointer;
+}
+
+#search-btn:hover {
+    background-color: #ffca2c;
+}
+
+/* Routes Section */
+#routes {
+    padding: 2rem;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+.map {
+    height: 300px;
+    background-color: #e9ecef;
+    margin-top: 1rem;
+    line-height: 300px;
+    color: gray;
+    border: 1px solid #ccc;
+}
+
+/* Contact Form */
+#contact {
+    padding: 2rem;
+    background: linear-gradient(120deg, #00aaff, #00ff6a);
+    color: white;
+}
+
+#contact-form input, #contact-form textarea, #contact-form button {
+    width: 100%;
+    margin: 0.5rem 0;
+    padding: 0.8rem;
+}
+
+#contact-form button {
+    background-color: #0daad5;
+    border: none;
+    cursor: pointer;
+}
+
+#contact-form button:hover {
+    background-color: #0f72a3;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 1rem;
+    background: linear-gradient(120deg, #00aaff, #00ff6a);
+    color: white;
+}
+
+footer .social-media a {
+    color: white;
+    margin: 0 0.5rem;
+    text-decoration: none;
+}

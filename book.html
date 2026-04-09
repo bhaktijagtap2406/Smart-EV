@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Ride</title>
+    <link rel="stylesheet" href="book.css">
+    <script defer src="book.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="navbar">
+        <div class="logo">RideEasy</div>
+        <nav>
+            <a href="#book-ride">Book Ride</a>
+            <a href="#contact">Contact Us</a>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1>Book Your Ride Instantly</h1>
+        <p>Quick and easy ride booking at your fingertips.</p>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="book-ride" class="booking">
+        <h2>Book Your Ride</h2>
+        <form id="ride-form">
+            <label for="pickup">Pickup Location</label>
+            <input type="text" id="pickup" placeholder="Enter your pickup location" required>
+            
+            <label for="destination">Destination</label>
+            <input type="text" id="destination" placeholder="Enter your destination" required>
+            
+            <label for="date">Date</label>
+            <input type="date" id="date" required>
+            
+            <label for="time">Time</label>
+            <input type="time" id="time" required>
+            
+            <button type="submit" class="book-btn">Book Ride</button>
+        </form>
+        <div id="confirmation-message" class="hidden">
+            <h3>Booking Confirmed!</h3>
+            <p>Your ride from <span id="pickup-display"></span> to <span id="destination-display"></span> has been booked for <span id="date-display"></span> at <span id="time-display"></span>.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 RideEasy. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
